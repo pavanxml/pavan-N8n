@@ -20,6 +20,7 @@ jobs:
         uses: ./.github/actions/setup-nodejs
         with:
           build-command: turbo build --filter=*nodes*
+          runner-provider: ${{ vars.RUNNER_PROVIDER || 'github' }}
 
       - run: npm install --prefix=.github/scripts --no-package-lock
 
