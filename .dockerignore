@@ -1,0 +1,6 @@
+*
+!Dockerfile
+!install.cjs
+!start.sh
+!public/
+!public/**

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Join Pavan’s n8n workspace</title>
+  <link rel="stylesheet" href="/static/join.css">
+  <script defer src="/static/invitation.js"></script>
+</head>
+<body>
+  <main>
+    <header><span aria-hidden="true">P</span> Pavan’s workspace</header>
+    <h1>Sign up for n8n</h1>
+    <p>Open the invitation from your workspace owner, or paste the full invitation link below to create your account.</p>
+    <form method="dialog" autocomplete="off">
+      <label for="invite">Invitation link</label>
+      <input required id="invite" type="url" maxlength="4096" spellcheck="false" placeholder="https://…/signup?token=…" aria-describedby="status">
+      <p id="status" role="alert"></p>
+      <button type="submit" disabled>Continue to sign up <span aria-hidden="true">→</span></button>
+    </form>
+    <noscript>Open your original invitation directly in a browser with JavaScript enabled.</noscript>
+    <aside><strong>Need an invitation?</strong> Ask the owner to invite your email address under Instance settings → Users. Keep your link private.</aside>
+    <footer>Already a member? <a href="/signin">Sign in</a></footer>
+  </main>
+</body>
+</html>

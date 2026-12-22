@@ -1,0 +1,12 @@
+{
+  "name": "n8n-render-deployment",
+  "private": true,
+  "scripts": {
+    "lint": "node --check install.cjs && node --check public/static/invitation.js && node --check public/static/workspace-join.js",
+    "typecheck": "tsc --noEmit --allowJs --checkJs --skipLibCheck --target es2022 --module nodenext --types node install.cjs public/static/invitation.js public/static/workspace-join.js"
+  },
+  "devDependencies": {
+    "@types/node": "24.5.0",
+    "typescript": "5.9.3"
+  }
+}

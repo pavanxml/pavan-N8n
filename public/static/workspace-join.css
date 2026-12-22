@@ -1,0 +1,16 @@
+.workspace-join-link {
+  position: fixed;
+  z-index: 100;
+  top: max(14px, env(safe-area-inset-top));
+  right: 16px;
+  padding: 10px 16px;
+  border-radius: 9px;
+  background: #4438ac;
+  color: white !important;
+  font: 600 14px/1.5 system-ui, sans-serif;
+  text-decoration: none;
+}
+.workspace-join-link:is(:hover,:focus-visible) { background: #342a86; text-decoration: underline; }
+@media(max-height: 550px) {
+  .workspace-join-link { position: static; display: block; width: fit-content; margin: 12px auto; }
+}
