@@ -19,3 +19,10 @@ aside { margin: 24px 0; color: #525772; padding: 15px; background: #f5f6fa; bord
 strong { display: block; color: #2a3045; margin-bottom: 4px; }
 footer { text-align: center; }
 a { color: #4438ac; }
+nav { display: grid; gap: 12px; }
+nav a { padding: 12px 14px; border-radius: 10px; text-align: center; text-decoration: none; }
+nav .primary { color: #fff; background: #4438ac; }
+nav .primary:hover { background: #342a86; }
+nav .secondary { border: 1px solid #c9c3e9; }
+nav .secondary:hover { background: #f3f2fc; }
+aside:last-child { margin-bottom: 0; }

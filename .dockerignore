@@ -1,6 +1,7 @@
 *
 !Dockerfile
 !install.cjs
+!workspace.cjs
 !start.sh
 !public/
 !public/**

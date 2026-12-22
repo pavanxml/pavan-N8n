@@ -4,7 +4,7 @@ FROM n8nio/n8n:2.50.17@sha256:8848c925e55a12bbaef741ed0b78d05d3423da9738a5202a7e
 ARG GOOGLE_SITE_FILE
 USER root
 COPY public /opt/workspace/public
-COPY install.cjs start.sh /opt/workspace/
+COPY install.cjs workspace.cjs start.sh /opt/workspace/
 RUN node /opt/workspace/install.cjs
 USER node
 ENV N8N_PROTOCOL=https N8N_PROXY_HOPS=1 N8N_SECURE_COOKIE=true \
@@ -13,7 +13,9 @@ ENV N8N_PROTOCOL=https N8N_PROXY_HOPS=1 N8N_SECURE_COOKIE=true \
     N8N_DIAGNOSTICS_ENABLED=false N8N_PERSONALIZATION_ENABLED=false \
     N8N_PUBLIC_API_DISABLED=true N8N_PUBLIC_API_SWAGGERUI_DISABLED=true \
     N8N_INVITE_LINKS_EMAIL_ONLY=false N8N_GIT_NODE_DISABLE_BARE_REPOS=true \
-    N8N_ADDITIONAL_NON_UI_ROUTES="google[a-f0-9]+[.]html:join[.]html" \
+    N8N_ADDITIONAL_NON_UI_ROUTES="google[a-f0-9]+[.]html:join[.]html:welcome[.]html" \
+    EXTERNAL_HOOK_FILES=/opt/workspace/workspace.cjs \
+    N8N_RUNNERS_GRANT_TOKEN_TTL=90 \
     EXTERNAL_FRONTEND_HOOKS_URLS=/static/workspace-join.js \
     EXECUTIONS_DATA_PRUNE=true EXECUTIONS_DATA_MAX_AGE=168 EXECUTIONS_DATA_PRUNE_MAX_COUNT=500 \
     DB_POSTGRESDB_SSL_ENABLED=true DB_POSTGRESDB_SSL_REJECT_UNAUTHORIZED=true \
